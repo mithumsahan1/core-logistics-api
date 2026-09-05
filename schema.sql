@@ -12,8 +12,3 @@ CREATE TABLE shipments (
     destination VARCHAR(255) NOT NULL
 );
 
-CREATE TABLE IF NOT EXISTS packages (
-    id SERIAL PRIMARY KEY,
-    package_id VARCHAR(50) NOT NULL,
-    weight INT NOT NULL
-);
